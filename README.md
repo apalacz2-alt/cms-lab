@@ -8,7 +8,7 @@ Karta MP1 - Błękitna Głębia - Centrum Nurkowe
   2. Nurkowanie próbne (Intro) pod okiem instruktora
   3. Zorganizowane wyjazdy nurkowe
   4. Wypożyczalnia sprzętu nurkowego
-- **Grupa docelowa:** Dorośli i młodzież (18-50 lat), zarówno osoby bez doświadczenia chcące zrobić kurs przed urlopem, jak i certyfikowani nurkowie szukający wyjazdów lub sprzętu.
+- **Grupa docelowa:** Dorośli i młodzież (18-50 lat), zarówno osoby bez doświadczenia chcące zrobić kurs, jak i certyfikowani nurkowie szukający wyjazdów lub sprzętu.
 
 ## 2. Persony
 
