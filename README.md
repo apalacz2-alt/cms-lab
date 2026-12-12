@@ -5,10 +5,10 @@
 - **Nazwa:** Błękitna Głębia – Centrum Nurkowe
 - **Branża:** Sport i rekreacja (szkolenia nurkowe)
 - **Oferta:**
-  1. Kursy nurkowania dla początkujących i zaawansowanych (certyfikaty OWD, AOWD)
-  2. Nurkowanie próbne (Intro) z instruktorem
-  3. Zorganizowane wyjazdy nurkowe
-  4. Wypożyczalnia sprzętu nurkowego
+1. Kursy nurkowania dla początkujących i zaawansowanych (certyfikaty OWD, AOWD)
+2. Nurkowanie próbne (Intro) z instruktorem
+3. Zorganizowane wyjazdy nurkowe
+4. Wypożyczalnia sprzętu nurkowego
 - **Grupa docelowa:** Dorośli i młodzież (18–50 lat) – zarówno osoby bez doświadczenia, które chcą spróbować nurkowania przed wakacjami, jak i certyfikowani nurkowie szukający wyjazdów albo sprzętu.
 
 ---
