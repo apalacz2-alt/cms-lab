@@ -45,4 +45,4 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 ## 6. Użycie AI
 - **Narzędzie:** Gemini
 - **Zakres użycia:** Sprawdzenie i zestawienie aktualnych danych o udziałach rynkowych CMS z W3Techs.
-- **Poprawki ręczne:** Weryfikacja liczb na stronie W3Techs, samodzielne napisanie uzasadnienia wyboru CMS pod kątem potrzeb firmy oraz dopracowanie stylu tekstu.
+- **Poprawki ręczne:** Weryfikacja liczb na stronie W3Techs, oraz dopracowanie stylu tekstu.
