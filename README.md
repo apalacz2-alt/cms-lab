@@ -1,4 +1,3 @@
-# cms-lab
 Karta MP1 - Błękitna Głębia - Centrum Nurkowe
 
 ## 1. Firma
