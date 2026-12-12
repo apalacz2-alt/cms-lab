@@ -50,3 +50,8 @@ Według danych W3Techs (grudzień 2026) WordPress jest zdecydowanym liderem rynk
 
 ## 5. Link do ZIP
 * Punkt startowy witryny: [`mp1-start.zip`](./mp1-start.zip)
+
+* ## 6. Użycie AI
+* **Narzędzie:** Gemini (asystent AI)
+* **Zakres użycia:** przygotowanie wstępnego opisu na stronę „O nas” oraz zestawienie danych W3Techs.
+* **Poprawki ręczne:** * **Poprawki ręczne:** Weryfikacja opisów pod kątem wymagań zadania, ręczne dodanie podstrony w kokpicie oraz eksport witryny do pliku ZIP.
