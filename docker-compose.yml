@@ -1,61 +1,82 @@
 services:
 
- db:
+  db:
 
-  image: mariadb:11
+    image: mariadb:11
 
-  environment:
+    restart: unless-stopped
 
-   MARIADB_DATABASE: wordpress
+    ports:
 
-   MARIADB_USER: wp
+      - "8080:80" # port WordPressa publikujemy tutaj, bo wp dzieli sieć z db
 
-   MARIADB_PASSWORD: wp_haslo_lab
+    environment:
 
-   MARIADB_ROOT_PASSWORD: root_haslo_lab
+      MARIADB_DATABASE: wordpress
 
-  volumes: 
+      MARIADB_USER: wp
 
-   - db:/var/lib/mysql
+      MARIADB_PASSWORD: wp_haslo_lab
+
+      MARIADB_ROOT_PASSWORD: root_haslo_lab
+
+    volumes:
+
+      - db:/var/lib/mysql
+
+    healthcheck:
+
+      test: [ "CMD", "healthcheck.sh", "--connect", "--innodb_initialized" ]
+
+      interval: 5s
+
+      timeout: 5s
+
+      retries: 20
 
 
 
- wordpress:
+  wordpress:
 
-  image: wordpress:latest
+    image: wordpress:latest
 
-  ports: 
+    restart: unless-stopped
 
-   - "8080:80"
+    network_mode: "service:db"
 
-  environment:
+    environment:
 
-   WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_HOST: 127.0.0.1
 
-   WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_USER: wp
 
-   WORDPRESS_DB_PASSWORD: wp_haslo_lab
+      WORDPRESS_DB_PASSWORD: wp_haslo_lab
 
-   WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_NAME: wordpress
 
-   CODESPACE_NAME: ${CODESPACE_NAME}
+      CODESPACE_NAME: ${CODESPACE_NAME}
 
-   PF_DOMAIN: ${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}
+      PF_DOMAIN: ${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}
 
-   WORDPRESS_CONFIG_EXTRA: |
+      WORDPRESS_CONFIG_EXTRA: |
 
-    $$u= 'https://' . getenv('CODESPACE_NAME') . '-8080.' . getenv('PF_DOMAIN');
+        $$u = 'https://' . getenv('CODESPACE_NAME') . '-8080.' . getenv('PF_DOMAIN');
 
-    define('WP_HOME', $$u); define('WP_SITEURL', $$u);
+        define('WP_HOME', $$u);
 
-    $$_SERVER['HTTPS'] = 'on';
+        define('WP_SITEURL', $$u);
 
-  depends_on: 
+        $$_SERVER['HTTPS'] = 'on';
 
-   - db
+    depends_on:
+
+      db:
+
+        condition: service_healthy
 
 
 
 volumes:
 
- db: {}
+  db:
+
