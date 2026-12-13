@@ -41,8 +41,8 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 
 ## 6. Użycie AI
 - **Narzędzie:** Gemini
-- **Zakres:** Wskazówki nawigacyjne po panelu i edytorze WordPressa (pierwszy kontakt z tym systemem – pomoc w odnalezieniu ustawień szablonów, stylów i bloków), zebranie danych o udziale rynkowym CMS (W3Techs) oraz pomoc w ułożeniu treści i stylistyce tekstów.
-- **Poprawki ręczne:** Samodzielne skonfigurowanie całej witryny w edytorze, dostosowanie tekstów oraz weryfikacja statystyk na W3Techs.
+- **Zakres:** Wskazówki nawigacyjne po panelu i edytorze WordPressa (pierwszy kontakt z tym systemem – pomoc w odnalezieniu ustawień szablonów, stylów i bloków), zebranie danych o udziale rynkowym CMS (W3Techs), pomoc w ułożeniu treści i stylistyce tekstów oraz wyszukanie i zestawienie źródeł i licencji do punktu 7.
+- **Poprawki ręczne:** Samodzielne skonfigurowanie całej witryny w edytorze, dostosowanie tekstów oraz weryfikacja statystyk na W3Techs i licencji zasobów.
 
 ## 7. Źródła i licencje (G4)
 
