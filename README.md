@@ -46,3 +46,15 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 - **Narzędzie:** Gemini
 - **Zakres użycia:** Sprawdzenie i zestawienie aktualnych danych o udziałach rynkowych CMS z W3Techs oraz dopracowanie interpunkcji i stylu tekstu
 - **Poprawki ręczne:** Weryfikacja liczb na stronie W3Techs.
+- ## Źródła, autorzy i licencje (G4)
+
+| Kategoria | Nazwa zasobu | Autor | Licencja | Link źródłowy |
+| :--- | :--- | :--- | :--- | :--- |
+| **CMS** | WordPress | WordPress Contributors | GPLv2 lub nowsza | https://wordpress.org/ |
+| **Motyw** | Twenty Twenty-Five | WordPress.org | GPLv2 lub nowsza | https://wordpress.org/themes/twentytwentyfive/ |
+| **Font (lokalny)** | Montserrat | Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly | SIL Open Font License 1.1 (OFL) | https://fonts.google.com/specimen/Montserrat |
+| **Font (lokalny)** | Open Sans | Steve Matteson | SIL Open Font License 1.1 (OFL) | https://fonts.google.com/specimen/Open+Sans |
+| **Font (motyw)** | Manrope | Mikhail Sharanda | SIL Open Font License 1.1 (OFL) | https://fonts.google.com/specimen/Manrope |
+| **Ikony** | Ikony bloków edytora (Gutenberg Icons) | WordPress Contributors | GPLv2 lub nowsza | https://github.com/WordPress/gutenberg |
+| **Wtyczki** | Brak zewnętrznych wtyczek (wyłącznie natywne bloki rdzenia WP) | — | — | — |
+| **Grafika / Tło** | Tło sekcji Hero (`#0b5d7a`, blok Okładka bez zewnętrznych zdjęć) | Opracowanie własne | Domena publiczna / własne | — |
