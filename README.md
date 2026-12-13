@@ -1,61 +1,48 @@
-Karta MP1 - Błękitna Głębia - Centrum Nurkowe
+# Błękitna Głębia – Centrum Nurkowe
 
 ## 1. Firma
-- **Nazwa:** Błękitna Głębia - Centrum Nurkowe
-- **Branża:** Sport i rekreacja (szkolenia nurkowe)
+- **Nazwa:** Błękitna Głębia – Centrum Nurkowe
+- **Branża:** Sport i rekreacja (szkolenia i wyjazdy nurkowe)
 - **Oferta:**
-  1. Kursy nurkowania dla początkujących i zaawansowanych (certyfikaty OWD, AOWD)
-  2. Nurkowanie próbne (Intro) pod okiem instruktora
-  3. Zorganizowane wyjazdy nurkowe
-  4. Wypożyczalnia sprzętu nurkowego
-- **Grupa docelowa:** Dorośli i młodzież (18-50 lat), zarówno osoby bez doświadczenia chcące zrobić kurs, jak i certyfikowani nurkowie szukający wyjazdów lub sprzętu.
+  1. Kursy nurkowania dla początkujących i zaawansowanych (OWD, AOWD)
+  2. Weekendowe i zagraniczne wyprawy nurkowe
+  3. Wypożyczalnia sprzętu nurkowego
+- **Grupa docelowa:** Dorośli i młodzież (18–50 lat) – osoby chcące zacząć przygodę z nurkowaniem oraz certyfikowani nurkowie szukający wyjazdów lub sprzętu.
 
 ## 2. Persony
 
-### Persona 1: Kacper (26 lat) - początkujący
-- **Cel:** Chce zrobić podstawowy kurs nurkowania przed wyjazdem na wakacje.
-- **Problem:** Nigdy wcześniej nie nurkował, nie wie ile kosztuje kurs ze sprzętem i czy zajęcia odbywają się w weekendy.
+### Patryk (26 lat) – początkujący
+- **Cel:** Chce zrobić podstawowy kurs nurkowania OWD przed wakacjami.
+- **Problem:** Nigdy wcześniej nie nurkował i szuka prostych informacji o szkoleniu oraz terminach.
 - **Urządzenie:** Smartfon
-- **Oczekiwana akcja (CTA):** Kliknięcie przycisku **Zapisz się na kurs** i wysłanie formularza kontaktowego.
+- **Akcja (CTA):** Kliknięcie przycisku **Zapisz się na kurs** i wysłanie zapytania przez formularz.
 
-### Persona 2: Marta (38 lat) - certyfikowany nurek
-- **Cel:** Szuka grupy na weekendowy wyjazd nurkowy i chce wypożyczyć brakujący sprzęt.
-- **Problem:** Nie ma czasu dzwonić i dopytywać o szczegóły, woli szybko sprawdzić terminy wyjazdów oraz cennik wypożyczenia na stronie.
+### Marta (38 lat) – certyfikowany nurek
+- **Cel:** Szuka weekendowego wyjazdu nurkowego i chce wypożyczyć sprzęt na miejscu.
+- **Problem:** Nie ma czasu dzwonić – chce szybko przejrzeć ofertę i napisać wiadomość.
 - **Urządzenie:** Laptop
-- **Oczekiwana akcja (CTA):** Kliknięcie **Zarezerwuj miejsce** albo wysłanie wiadomości przez zakładkę Kontakt.
+- **Akcja (CTA):** Przejście do zakładki **Kontakt** i wysłanie formularza.
 
-## 3. Mapa strony
-Struktura ma 8 podstron na maksymalnie 2 poziomach:
-
+## 3. Mapa strony (8 podstron, max 2 poziomy)
 - Strona główna (`/`)
 - O nas (`/o-nas/`)
 - Oferta (`/oferta/`)
-  - Kursy nurkowania (`/oferta/kursy/`)
-  - Wyprawy nurkowe (`/oferta/wyprawy/`)
-  - Wypożyczalnia sprzętu (`/oferta/wypozyczalnia/`)
+  - Kursy nurkowania (`/oferta/kursy-nurkowania/`)
+  - Wyprawy nurkowe (`/oferta/wyprawy-nurkowe/`)
+  - Wypożyczalnia sprzętu (`/oferta/wypozyczalnia-sprzetu/`)
 - Kontakt (`/kontakt/`)
 - Polityka prywatności (`/polityka-prywatnosci/`)
 
 ## 4. Wybór CMS
-Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród stron korzystających z CMS (37,7% wszystkich stron w sieci), wyraźnie wyprzedzając Shopify (8,2%), Wix (6,2%) oraz Drupala (0,9%). Dla centrum nurkowego WordPress jest lepszym wyborem niż nastawiony głównie na sklepy internetowe Shopify czy zamknięty Wix, ponieważ nie wymaga stałego abonamentu za platformę i pozwala łatwo dodać formularz zapisów (np. przez wtyczkę Contact Form 7). Z kolei w porównaniu do Drupala, który jest bardziej skomplikowany w konfiguracji, WordPress jest prostszy w obsłudze i pozwoli instruktorom samodzielnie aktualizować terminy kursów i wyjazdów.
+Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród stron z CMS (37,7% wszystkich stron w sieci), wyprzedzając Shopify (8,2%), Wix (6,2%) oraz Drupala (0,9%). Dla centrum nurkowego jest lepszy niż Shopify (nastawiony na sklepy) czy płatny Wix, a przy tym znacznie prostszy w obsłudze niż Drupal – pozwala łatwo edytować ofertę i dodać formularz kontaktowy bez dodatkowych kosztów.
 
-## 5. Link do ZIP
+## 5. Pliki projektu
 - Punkt startowy witryny: [mp1-start.zip](./mp1-start.zip)
 
 ## 6. Użycie AI
 - **Narzędzie:** Gemini
-- **Zakres użycia:** Sprawdzenie i zestawienie aktualnych danych o udziałach rynkowych CMS z W3Techs oraz dopracowanie interpunkcji i stylu tekstu
-- **Poprawki ręczne:** Weryfikacja liczb na stronie W3Techs.
-- ## Źródła, autorzy i licencje (G4)
+- **Zakres:** Pomoc w zebraniu danych o udziale rynkowym CMS (W3Techs), ułożeniu treści podstron i poprawie stylistyki tekstu.
+- **Poprawki ręczne:** Weryfikacja statystyk na W3Techs oraz samodzielne dostosowanie tekstów i układu strony.
 
-| Kategoria | Nazwa zasobu | Autor | Licencja | Link źródłowy |
-| :--- | :--- | :--- | :--- | :--- |
-| **CMS** | WordPress | WordPress Contributors | GPLv2 lub nowsza | https://wordpress.org/ |
-| **Motyw** | Twenty Twenty-Five | WordPress.org | GPLv2 lub nowsza | https://wordpress.org/themes/twentytwentyfive/ |
-| **Font (lokalny)** | Montserrat | Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly | SIL Open Font License 1.1 (OFL) | https://fonts.google.com/specimen/Montserrat |
-| **Font (lokalny)** | Open Sans | Steve Matteson | SIL Open Font License 1.1 (OFL) | https://fonts.google.com/specimen/Open+Sans |
-| **Font (motyw)** | Manrope | Mikhail Sharanda | SIL Open Font License 1.1 (OFL) | https://fonts.google.com/specimen/Manrope |
-| **Ikony** | Ikony bloków edytora (Gutenberg Icons) | WordPress Contributors | GPLv2 lub nowsza | https://github.com/WordPress/gutenberg |
-| **Wtyczki WordPress** | Brak zewnętrznych wtyczek (wyłącznie natywne bloki rdzenia WP) | — | — | — |
-| **Narzędzie audytowe (rozszerzenie przeglądarki)** | WAVE Evaluation Tool | WebAIM | Freeware (bezpłatne rozszerzenie) | https://wave.webaim.org/ |
-| **Grafika / Tło** | Tło sekcji Hero (`#0b5d7a`, blok Okładka bez zewnętrznych zdjęć) | Opracowanie własne | Domena publiczna / własne | — |
+## 7. Źródła i licencje (G4)
+Projekt opiera się wyłącznie na wbudowanych blokach WordPressa (bez zewnętrznych wtyczek i zdjęć z banków fotograf
