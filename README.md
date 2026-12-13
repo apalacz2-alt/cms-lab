@@ -52,4 +52,4 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 | **Motyw** | Twenty Twenty-Five | WordPress.org | GPLv2+ | https://wordpress.org/themes/twentytwentyfive/ |
 | **Font** | Montserrat | Julieta Ulanovsky i zespół | OFL 1.1 | https://fonts.google.com/specimen/Montserrat |
 | **Font** | Open Sans | Steve Matteson | OFL 1.1 | https://fonts.google.com/specimen/Open+Sans |
-| **Zdjęcie (Hero)** | `nurkowanie.webp` | [Imię i nazwisko / nick autora] | [np. Unsplash License / Pexels / CC0] | [Link do źródła zdjęcia] |
+| **Zdjęcie (Hero)** | `nurkowanie.webp` | [Piotr Kołaczek] | Unsplash License / Pexels / CC0] | [](https://www.medicover.pl/zdrowie/aktywnosc-fizyczna/nurkowanie/)] |
