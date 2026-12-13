@@ -53,3 +53,4 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 | **Font** | Montserrat | Julieta Ulanovsky i zespół | OFL 1.1 | https://fonts.google.com/specimen/Montserrat |
 | **Font** | Open Sans | Steve Matteson | OFL 1.1 | https://fonts.google.com/specimen/Open+Sans |
 | **Zdjęcie (Hero)** | Photography of two persons underwater | Francisco Jesús Navarro Hernández (@bergoglio) | Unsplash License | https://unsplash.com/photos/photography-of-two-persons-underwater-dtCTfjTEOgg |
+| Marek | https://unsplash.com/photos/a-man-in-a-wet-suit-diving-in-the-ocean-UUkc69a4q4M
