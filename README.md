@@ -48,10 +48,12 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 
 ## 7. Źródła i licencje (G4)
 
+## 7. Źródła i licencje (G4)
+
 | Zasób | Nazwa | Autor | Licencja | Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **CMS** | WordPress | WordPress Contributors | GPLv2+ | https://wordpress.org/ |
 | **Motyw** | Twenty Twenty-Five | WordPress.org | GPLv2+ | https://wordpress.org/themes/twentytwentyfive/ |
 | **Font** | Montserrat | Julieta Ulanovsky i zespół | OFL 1.1 | https://fonts.google.com/specimen/Montserrat |
 | **Font** | Open Sans | Steve Matteson | OFL 1.1 | https://fonts.google.com/specimen/Open+Sans |
-| **Zdjęcie (Hero)** | A scuba diver explores the underwater world | Niklas Jonasson (@niklasjonasson) | Unsplash License | https://unsplash.com/photos/a-scuba-diver-explores-the-underwater-world-ZVGOzYb9QSg |
+| **Zdjęcie (Hero)** | Photography of two persons underwater | Francisco Jesús Navarro Hernández (@bergoglio) | Unsplash License | https://unsplash.com/photos/photography-of-two-persons-underwater-dtCTfjTEOgg |
