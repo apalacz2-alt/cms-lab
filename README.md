@@ -41,8 +41,15 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 
 ## 6. Użycie AI
 - **Narzędzie:** Gemini
-- **Zakres:** Pomoc w zebraniu danych o udziale rynkowym CMS (W3Techs), ułożeniu treści podstron i poprawie stylistyki tekstu.
-- **Poprawki ręczne:** Weryfikacja statystyk na W3Techs oraz samodzielne dostosowanie tekstów i układu strony.
+- **Zakres:** Wskazówki nawigacyjne po panelu i edytorze WordPressa (pierwszy kontakt z tym systemem – pomoc w odnalezieniu ustawień szablonów, stylów i bloków), zebranie danych o udziale rynkowym CMS (W3Techs) oraz pomoc w ułożeniu treści i stylistyce tekstów.
+- **Poprawki ręczne:** Samodzielne skonfigurowanie całej witryny w edytorze, dostosowanie tekstów oraz weryfikacja statystyk na W3Techs.
 
 ## 7. Źródła i licencje (G4)
-Projekt opiera się wyłącznie na wbudowanych blokach WordPressa (bez zewnętrznych wtyczek i zdjęć z banków fotograf
+Projekt opiera się wyłącznie na wbudowanych blokach WordPressa (bez zewnętrznych wtyczek i zdjęć z banków fotografii).
+
+| Zasób | Nazwa | Autor | Licencja | Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **CMS** | WordPress | WordPress Contributors | GPLv2+ | https://wordpress.org/ |
+| **Motyw** | Twenty Twenty-Five | WordPress.org | GPLv2+ | https://wordpress.org/themes/twentytwentyfive/ |
+| **Font** | Montserrat | Julieta Ulanovsky i zespół | OFL 1.1 | https://fonts.google.com/specimen/Montserrat |
+| **Font** | Open Sans | Steve Matteson | OFL 1.1 | https://fonts.google.com/specimen/Open+Sans |
