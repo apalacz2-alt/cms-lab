@@ -56,5 +56,6 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 | **Font (lokalny)** | Open Sans | Steve Matteson | SIL Open Font License 1.1 (OFL) | https://fonts.google.com/specimen/Open+Sans |
 | **Font (motyw)** | Manrope | Mikhail Sharanda | SIL Open Font License 1.1 (OFL) | https://fonts.google.com/specimen/Manrope |
 | **Ikony** | Ikony bloków edytora (Gutenberg Icons) | WordPress Contributors | GPLv2 lub nowsza | https://github.com/WordPress/gutenberg |
-| **Wtyczki** | Brak zewnętrznych wtyczek (wyłącznie natywne bloki rdzenia WP) | — | — | — |
+| **Wtyczki WordPress** | Brak zewnętrznych wtyczek (wyłącznie natywne bloki rdzenia WP) | — | — | — |
+| **Narzędzie audytowe (rozszerzenie przeglądarki)** | WAVE Evaluation Tool | WebAIM | Freeware (bezpłatne rozszerzenie) | https://wave.webaim.org/ |
 | **Grafika / Tło** | Tło sekcji Hero (`#0b5d7a`, blok Okładka bez zewnętrznych zdjęć) | Opracowanie własne | Domena publiczna / własne | — |
