@@ -46,10 +46,6 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 
 ## 7. Źródła i licencje (G4)
 
-## 7. Źródła i licencje (G4)
-
-## 7. Źródła i licencje (G4)
-
 | Zasób | Nazwa | Autor | Licencja | Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **CMS** | WordPress | WordPress Contributors | GPLv2+ | https://wordpress.org/ |
