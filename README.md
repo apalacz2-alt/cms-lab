@@ -27,9 +27,9 @@
 - Strona główna (`/`)
 - O nas (`/o-nas/`)
 - Oferta (`/oferta/`)
-  - Kursy nurkowania (`/oferta/kursy-nurkowania/`)
-  - Wyprawy nurkowe (`/oferta/wyprawy-nurkowe/`)
-  - Wypożyczalnia sprzętu (`/oferta/wypozyczalnia-sprzetu/`)
+  - Kursy nurkowania (`/oferta/kursy/`)
+  - Wyprawy nurkowe (`/oferta/wyprawy/`)
+  - Wypożyczalnia sprzętu (`/oferta/wypozyczalnia/`)
 - Kontakt (`/kontakt/`)
 - Polityka prywatności (`/polityka-prywatnosci/`)
 
@@ -41,8 +41,8 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 
 ## 6. Użycie AI
 - **Narzędzie:** Gemini
-- **Zakres:** Wskazówki nawigacyjne po panelu i edytorze WordPressa (pierwszy kontakt z tym systemem – pomoc w odnalezieniu ustawień szablonów, stylów i bloków), zebranie danych o udziale rynkowym CMS (W3Techs), pomoc w ułożeniu treści i stylistyce tekstów oraz wyszukanie i zestawienie źródeł i licencji do punktu 7.
-- **Poprawki ręczne:** Samodzielne skonfigurowanie całej witryny w edytorze, dostosowanie tekstów oraz weryfikacja statystyk na W3Techs i licencji zasobów.
+- **Zakres:** Wskazówki nawigacyjne po panelu i edytorze WordPressa (pierwszy kontakt z tym systemem – pomoc w odnalezieniu ustawień szablonów, stylów i bloków), wygenerowanie struktury i stylów (Dodatkowy CSS) formularza kontaktowego na podstronie *Kontakt*, zebranie danych o udziale rynkowym CMS (W3Techs), pomoc w ułożeniu treści i stylistyce tekstów oraz wyszukanie i zestawienie źródeł i licencji do punktu 7.
+- **Poprawki ręczne:** Samodzielne skonfigurowanie witryny w edytorze, dostosowanie tekstów i układu podstron, przetestowanie działania formularza kontaktowego oraz weryfikacja statystyk na W3Techs i licencji zasobów.
 
 ## 7. Źródła i licencje (G4)
 
@@ -50,8 +50,9 @@ Według danych W3Techs z grudnia 2026 roku WordPress ma 57,2% udziału wśród s
 | :--- | :--- | :--- | :--- | :--- |
 | **CMS** | WordPress | WordPress Contributors | GPLv2+ | https://wordpress.org/ |
 | **Motyw** | Twenty Twenty-Five | WordPress.org | GPLv2+ | https://wordpress.org/themes/twentytwentyfive/ |
+| **Wtyczka** | Contact Form 7 | Takayuki Miyoshi | GPLv2+ | https://wordpress.org/plugins/contact-form-7/ |
 | **Font** | Montserrat | Julieta Ulanovsky i zespół | OFL 1.1 | https://fonts.google.com/specimen/Montserrat |
 | **Font** | Open Sans | Steve Matteson | OFL 1.1 | https://fonts.google.com/specimen/Open+Sans |
 | **Zdjęcie (Hero)** | Photography of two persons underwater | Francisco Jesús Navarro Hernández (@bergoglio) | Unsplash License | https://unsplash.com/photos/photography-of-two-persons-underwater-dtCTfjTEOgg |
-| Marek | https://unsplash.com/photos/a-man-in-a-wet-suit-diving-in-the-ocean-UUkc69a4q4M
-| Anna | https://unsplash.com/photos/a-man-holding-a-fish-in-his-hand-under-water-qdaHys3T-FA
+| **Zdjęcie (O nas – Marek)** | A man in a wet suit diving in the ocean | Conner Baker (@connerbaker) | Unsplash License | https://unsplash.com/photos/a-man-in-a-wet-suit-diving-in-the-ocean-UUkc69a4q4M |
+| **Zdjęcie (O nas – Anna)** | A man holding a fish in his hand under water | Levi Arnold (@leviarnold) | Unsplash License | https://unsplash.com/photos/a-man-holding-a-fish-in-his-hand-under-water-qdaHys3T-FA |
